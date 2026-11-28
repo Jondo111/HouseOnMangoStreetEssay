@@ -1,0 +1,35 @@
+.Container
+{
+    display: flex;
+    justify-content: center; 
+}
+
+.Partitions
+{
+    background-color: rgb(133, 133, 255);
+    width: 80vw;
+    height: 5vh;
+    border-radius: 10px;
+}
+
+.Headings
+{
+text-align: center;
+}
+
+.Paragraphs
+{
+text-align: left; 
+text-indent: 20px; 
+}
+
+.Images
+{
+margin: 2vh;
+width: 30vw;
+}
+
+.Line
+{
+
+}
